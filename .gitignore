@@ -1,0 +1,15 @@
+.venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+__pycache__/
+.pytest_cache/
+*.db
+*.db-shm
+*.db-wal
+*.log
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
